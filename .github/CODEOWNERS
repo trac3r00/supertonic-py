@@ -1,0 +1,21 @@
+# Repository governance and automation
+/.github/CODEOWNERS @trac3r00
+/.github/dependabot.yml @trac3r00
+/.github/workflows/ @trac3r00
+
+# Packaging, dependency, release, and publish surfaces
+/pyproject.toml @trac3r00
+/requirements*.txt @trac3r00
+/MANIFEST.in @trac3r00
+/CHANGELOG.md @trac3r00
+/SECURITY.md @trac3r00
+
+# Package source, auth/security-adjacent runtime code, and public server code
+/supertonic/ @trac3r00
+
+# Documentation, examples, and documentation publish configuration
+/docs/ @trac3r00
+/examples/ @trac3r00
+/notebook/ @trac3r00
+/mkdocs.yml @trac3r00
+/llms.txt @trac3r00
